@@ -1,0 +1,13 @@
+BUILD OGZEN APK USING ONLY YOUR PHONE
+
+This project includes a GitHub Actions workflow at .github/workflows/build-apk.yml.
+
+1. In your phone browser, sign in to GitHub and create a new repository named OGZEN. You can keep it Private.
+2. On the repository page, choose Add file > Upload files.
+3. Upload the CONTENTS of the OGZEN folder (including the hidden .github folder and its workflow file), then commit the upload to the main branch.
+4. Open the repository's Actions tab. Select "Build OGZEN APK" and tap "Run workflow" if it has not started automatically.
+5. Wait for the run to finish successfully. Open that run and find Artifacts near the bottom.
+6. Download the OGZEN-APK artifact ZIP, extract it on your phone, and tap app-debug.apk to install.
+7. If Android blocks installation, allow your browser or file manager to install unknown apps only for this installation, then install the APK.
+
+The APK is unsigned with a release key and is intended as a debug/test install. Keep the GitHub repository private if you do not want to publish the source. The app stores manually entered amounts locally; it does not connect to a bank or verify cash.
